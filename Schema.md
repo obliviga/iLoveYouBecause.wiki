@@ -16,7 +16,7 @@
 | first name   | string      | not null                |
 | last name    | string      |                         |
 | phone number | integer     | not null, unique        |
-| period       | date object | not null, default 1 day |
+| interval     | date object | not null, default 1 day |
 | user_id      | int         | not null, foreign key   |
 
 + user_id points to users table
